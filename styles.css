@@ -52,3 +52,23 @@ h3,.service-card h3{font-size:var(--type-h3);line-height:1.12}
 /* White surfaces preserve the white elements of Patriot’s brand artwork. */
 .site-header,.about-section{background:#fff}
 .about-section{border-block:1px solid var(--line)}
+
+/* Bright, white content surfaces; navy and maroon remain the brand accents. */
+.dark-section,.service-area,.quote-section{background:#fff;color:var(--text)}
+.dark-section,.service-area,.quote-section{border-top:1px solid var(--line)}
+.dark-section h2,.service-area h2{color:var(--navy)}
+.dark-section .eyebrow.light,.service-area .eyebrow.light{color:var(--maroon)}
+.dark-section .lead,.service-area p:not(.eyebrow){color:var(--muted)}
+.dark-section .btn-primary,.service-area .btn-light{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.dark-section .btn-primary:hover,.service-area .btn-light:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#fff}
+.process{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--maroon)}
+.process>div{border-bottom:1px solid var(--line)}
+.process>div:last-child{border:0}
+.process span{color:var(--maroon);background:#f4e9ec;border:1px solid #d9bac3}
+.process p{color:var(--muted)}
+.process strong{color:var(--navy)}
+.area-coverage{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--maroon)}
+.service-area .area-heading{color:var(--navy)}
+.area-list li{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.area-list li:before{color:var(--maroon)}
+.service-area .area-note{color:var(--muted)}
