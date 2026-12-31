@@ -48,3 +48,7 @@ h3,.service-card h3{font-size:var(--type-h3);line-height:1.12}
 @media(max-width:1080px){.service-card h3{min-height:0}}
 @media(max-width:820px){:root{--type-h1:clamp(3.2rem,8.3vw,4.7rem);--type-h2:clamp(2.5rem,5.5vw,3.2rem);--type-h3:1.9rem}.hero h1{font-size:var(--type-h1)}.area-grid{grid-template-columns:1fr}.trust-grid>div{font-size:var(--type-small)}}
 @media(max-width:480px){:root{--type-h1:clamp(3rem,10vw,3.8rem);--type-h2:2.5rem;--type-h3:1.8rem}.hero h1{font-size:var(--type-h1)}.area-coverage{padding:16px}.area-list{grid-template-columns:repeat(2,minmax(0,1fr))}.area-list li{padding:8px}.trust-grid>div,.hero-note,.footer-links a{font-size:var(--type-small)}.topbar-inner{font-size:.7rem}}
+
+/* White surfaces preserve the white elements of Patriot’s brand artwork. */
+.site-header,.about-section{background:#fff}
+.about-section{border-block:1px solid var(--line)}
