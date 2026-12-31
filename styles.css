@@ -71,3 +71,6 @@ h3,.service-card h3{font-size:var(--type-h3);line-height:1.12}
 .area-list li{background:#fff;color:var(--navy);border:1px solid var(--line)}
 .area-list li:before{color:var(--maroon)}
 .service-area .area-note{color:var(--muted)}
+
+/* Preserve the deliberately white page surfaces in browsers with automatic darkening. */
+:root{color-scheme:only light}
