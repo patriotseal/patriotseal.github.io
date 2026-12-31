@@ -19,9 +19,8 @@ footer{background:var(--navy-deep);color:#c9d5e1;padding:50px 0 20px}.footer-gri
 @media(max-width:480px){.container{width:calc(100% - 32px)}.section{padding:56px 0}.topbar-inner{font-size:.65rem;justify-content:center;text-align:center;min-height:30px}.topbar-inner>a{display:none}.hero-grid{padding-block:42px 35px}.hero h1{font-size:clamp(3.25rem,11vw,4rem)}.hero-text{font-size:1rem;margin-bottom:22px}.hero-actions .btn{width:100%}.hero-note{font-size:.75rem}.hero-visual svg{margin:12px 0}.visual-label,.visual-caption{font-size:.57rem}.visual-caption span:first-child{font-size:.75rem}.trust-grid{grid-template-columns:1fr;padding:15px 0;gap:10px}.trust-grid>div{font-size:.85rem;justify-content:flex-start;gap:8px;padding-left:9px}.trust-grid>div+div{border-left:none}.service-grid,.form-row{grid-template-columns:1fr}.service-card{padding:20px}.service-top{margin-bottom:13px}.service-card p{margin-bottom:15px}.quote-form{padding:20px}.contact-panel{padding:20px}.area-list{gap:7px}.area-list li{font-size:.8rem;padding:9px}.footer-grid{gap:20px}.footer-links a{font-size:.83rem}.main-nav{left:-16px;right:-16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
-/* Blend the supplied logo’s pale background into the surrounding white surfaces. */
-.brand-filter{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
-.brand img,.about-brand img{mix-blend-mode:multiply;filter:url(#patriot-logo-knockout)}
+/* Keep the original logo colors and white backing unchanged. */
+.brand img,.about-brand img{background:#fff;mix-blend-mode:normal;filter:none}
 .about-brand{background:transparent;border:0;border-left:4px solid var(--maroon);box-shadow:none;padding:clamp(24px,4vw,48px)}
 .about-brand img{margin:0 0 28px}
 
