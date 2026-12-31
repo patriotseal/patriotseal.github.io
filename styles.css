@@ -74,3 +74,9 @@ h3,.service-card h3{font-size:var(--type-h3);line-height:1.12}
 
 /* Preserve the deliberately white page surfaces in browsers with automatic darkening. */
 :root{color-scheme:only light}
+
+/* Keep the entire header light, including the credentials banner. */
+.topbar,.site-header,.nav-wrap,.main-nav,.menu-toggle{background-color:#fff;color:var(--navy);color-scheme:only light}
+.topbar{border-top:3px solid var(--maroon);border-bottom:1px solid var(--line)}
+.topbar a,.topbar-dot{color:var(--maroon)}
+.menu-toggle span{background:var(--navy)}
