@@ -80,3 +80,19 @@ h3,.service-card h3{font-size:var(--type-h3);line-height:1.12}
 .topbar{border-top:3px solid var(--maroon);border-bottom:1px solid var(--line)}
 .topbar a,.topbar-dot{color:var(--maroon)}
 .menu-toggle span{background:var(--navy)}
+
+/* Lower-section brand accents: retain white content surfaces and the approved header. */
+.services-section .service-top span{display:grid;place-items:center;min-width:34px;min-height:34px;border-radius:3px;background:var(--maroon);color:#fff}
+.services-section .service-card:nth-child(even){border-top-color:var(--navy)}
+.dark-section .process{background:var(--navy);border-color:var(--navy);border-top:4px solid var(--maroon);box-shadow:var(--shadow)}
+.dark-section .process>div{border-bottom-color:#ffffff25}
+.dark-section .process span{background:#ffffff12;border-color:#ffffff45;color:#fff}
+.dark-section .process strong{color:#fff}
+.dark-section .process p{color:#e0e8f0}
+.service-area .area-coverage{background:var(--maroon);border-color:var(--maroon);border-top:4px solid var(--navy);box-shadow:var(--shadow)}
+.service-area .area-coverage .area-heading{color:#fff}
+.service-area .area-list li{background:#fff;border-color:#fff;color:var(--navy)}
+.contact-panel{background:var(--navy);border-color:var(--navy);border-left:4px solid var(--maroon);color:#fff}
+.contact-panel .contact-label{color:#f3c6d1}
+.contact-panel .contact-phone,.contact-panel .contact-email{color:#fff}
+.contact-panel>p:last-child{color:#dce6f0}
