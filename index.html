@@ -52,18 +52,41 @@
           <div class="hero-actions"><a class="btn btn-primary" href="#quote">Request a Free Estimate <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="tel:+19123284601">Call (912) 328-4601</a></div>
           <p class="hero-note">Commercial Properties · HOAs · Churches · Professional Offices</p>
         </div>
-        <div class="hero-visual" aria-label="Stylized illustration of clearly marked parking spaces">
+        <div class="hero-visual" aria-label="Stylized parking lot blueprint showing striping, accessible markings, and directional arrows">
           <div class="visual-label"><span class="visual-dot"></span> PATRIOT / PAVEMENT CARE <span>01</span></div>
-          <svg viewBox="0 0 450 330" role="img" aria-label="Diagram of parallel parking lot striping and a directional arrow" xmlns="http://www.w3.org/2000/svg">
-            <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9baec2" stroke-opacity=".13" stroke-width="1"/></pattern></defs>
+          <svg viewBox="0 0 450 330" role="img" aria-label="Conceptual parking lot layout showing marked parking bays, an accessible parking space with wheelchair symbol, a striped access aisle, and two-way directional arrows" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9baec2" stroke-opacity=".13" stroke-width="1"/></pattern>
+              <pattern id="access-hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0V12" stroke="#f0c6cf" stroke-width="2.5" stroke-opacity=".85"/></pattern>
+            </defs>
             <rect x="1" y="1" width="448" height="328" rx="14" fill="url(#grid)" stroke="#fff" stroke-opacity=".18"/>
-            <g fill="none" stroke="#f4f7fa" stroke-width="5" stroke-linecap="square"><path d="M35 30H415M35 30V128M98 30V128M161 30V128M224 30V128M287 30V128M350 30V128M415 30V128M35 300H415M35 202V300M98 202V300M161 202V300M224 202V300M287 202V300M350 202V300M415 202V300"/></g>
-            <path d="M35 166H415" stroke="#9aafc3" stroke-opacity=".66" stroke-width="2" stroke-dasharray="10 12"/>
-            <path d="M208 145h38m-9-9 12 9-12 9" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <rect x="293" y="35" width="52" height="89" fill="#862b44" fill-opacity=".8" rx="3"/>
-            <path d="M298 48l42 42m-42-22 42 42m-42-4 16 16m4-86 22 22" stroke="#f0c6cf" stroke-opacity=".65" stroke-width="2"/>
-            <g fill="none" stroke="#c5d3e0" stroke-width="1.5"><path d="M66 46v66M58 46h16M58 112h16M166 314h118M166 309v11M284 309v11"/></g>
-            <path d="M99 188H351" stroke="#b65168" stroke-width="3" stroke-linecap="round"/>
+            <!-- Accessible bay and adjacent striped access aisle -->
+            <rect x="226.5" y="32.5" width="74" height="93" rx="2" fill="#275780" fill-opacity=".65"/>
+            <rect x="305.5" y="32.5" width="42" height="93" rx="2" fill="#862b44" fill-opacity=".85"/>
+            <rect x="305.5" y="32.5" width="42" height="93" rx="2" fill="url(#access-hatch)"/>
+            <!-- Parking stalls -->
+            <g fill="none" stroke="#f4f7fa" stroke-width="5" stroke-linecap="square"><path d="M35 30H415M35 30V128M98 30V128M161 30V128M224 30V128M303 30V128M350 30V128M415 30V128M35 300H415M35 202V300M98 202V300M161 202V300M224 202V300M287 202V300M350 202V300M415 202V300"/></g>
+            <!-- International Symbol of Access -->
+            <g transform="translate(263 79)" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="-5" cy="-20" r="5" fill="#fff" stroke="none"/>
+              <path d="M-7 -10L-4 7H12L21 21L28 17M-4 0H12"/>
+              <path d="M-9 -1A17 17 0 1 0 10 18"/>
+            </g>
+            <!-- Two-way travel lane -->
+            <path d="M35 165H415" stroke="#9aafc3" stroke-opacity=".66" stroke-width="2" stroke-dasharray="10 12"/>
+            <g fill="#f4f7fa">
+              <path d="M96 141H126V135L141 146L126 157V151H96Z"/>
+              <path d="M309 141H339V135L354 146L339 157V151H309Z"/>
+              <path d="M141 179H111V173L96 184L111 195V189H141Z"/>
+              <path d="M354 179H324V173L309 184L324 195V189H354Z"/>
+            </g>
+            <!-- Curb stop details -->
+            <g fill="#9aafc3" fill-opacity=".6">
+              <rect x="49" y="40" width="35" height="5" rx="2.5"/><rect x="112" y="40" width="35" height="5" rx="2.5"/><rect x="175" y="40" width="35" height="5" rx="2.5"/><rect x="365" y="40" width="35" height="5" rx="2.5"/>
+              <rect x="49" y="285" width="35" height="5" rx="2.5"/><rect x="112" y="285" width="35" height="5" rx="2.5"/><rect x="175" y="285" width="35" height="5" rx="2.5"/><rect x="238" y="285" width="35" height="5" rx="2.5"/><rect x="301" y="285" width="35" height="5" rx="2.5"/><rect x="365" y="285" width="35" height="5" rx="2.5"/>
+            </g>
+            <g fill="none" stroke="#c5d3e0" stroke-width="1.5" stroke-opacity=".9"><path d="M166 314h118M166 309v11M284 309v11"/></g>
+            <path d="M35 21H415" stroke="#b65168" stroke-width="3" stroke-linecap="round"/>
           </svg>
           <div class="visual-caption"><span>Protect your investment.</span><span>LAYOUT ILLUSTRATION</span></div>
         </div>
